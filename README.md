@@ -173,7 +173,9 @@ Open the [notebooks directory](notebooks/) and run the relevant setup cells in o
 
 The demo uses LoRA rank 32, seed 13. It needs the base model, the saved system prompt and the trained adapter. The adapter files are separate from the results archive.
 
-**Adapter access.** The demo currently expects a local Google Drive copy. A public download link is pending.
+**Trained weights:** [Download LoRA and QLoRA adapters](https://drive.google.com/drive/folders/1-Cb7a085dLXy3Tu9tH6TkP38tAR4dW-C?usp=share_link)
+
+The folder contains trained adapters for both methods with rank 32 and seeds 13, 42 and 2026.
 
 ```text
 MyDrive/DSSC5113/results/
