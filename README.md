@@ -29,6 +29,20 @@ Expected output
 
 The ordered product is shampoo. The cream is what arrived.
 
+## Test Set Freeze
+
+The test dataset was collected and manually annotated
+before model training.
+
+- Source: Kaspi.kz
+- Dataset type: Real customer complaints
+- Frozen commit: <COMMIT_SHA>
+- Freeze date: <DATE>
+- Test file: test.csv
+
+The test set was excluded from training, prompt selection,
+hyperparameter tuning and model selection.
+
 ## Data and split policy
 
 - [test.csv](./test.csv) contains real customer complaints. The primary source is [Kaspi Магазин](https://kaspi.kz/shop/). Keep the original reviews and screenshots for source verification. Cite each source in a separate index keyed by review ID and exclude personal information from public files.
