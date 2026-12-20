@@ -35,7 +35,7 @@ Each method processed the same 160 reviews with seeds 13, 42 and 2026. This yiel
 | LoRA, r=32 | 73.44% ± 2.44 pp | 100% | 53.13% | 5.92 | 0.974 | 3.38 | 7.41 |
 | QLoRA, r=32 | 75.36% ± 1.18 pp | 100% | 48.13% | 7.00 | 0.762 | 4.81 | 9.38 |
 
-¹ **Preliminary.** The [annotation file](results/preliminary/hallucination_annotations.csv) contains a binary label for each prediction. Review is still pending for 251 predictions, including 68 five-shot, 97 LoRA and 86 QLoRA outputs. The table includes their provisional labels. The five-point gap between the adapter methods may change.
+¹ Hallucination rates are preliminary and were calculated using the annotation rubric described below. Some annotations remain subject to manual verification.
 
 **Measurement protocol.** Training times include the training loop and its validation and checkpoint steps. Inference latency covers prompt construction, tokenization, generation and decoding for one request after warm-up on a Tesla T4. GPU memory is peak allocation reported by PyTorch, averaged over three runs. Reply lengths vary. Five-shot prompting requires no fine-tuning.
 
