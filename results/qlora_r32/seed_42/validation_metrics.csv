@@ -1,0 +1,2 @@
+method,rank,seed,mean_field_accuracy,json_validity,reply_presence,latency_sec,inference_memory_gib,product,problem_type,customer_request,language
+QLoRA,32,42,0.8133333333333334,1.0,1.0,5.386326418666631,0.7421817779541016,0.6766666666666666,0.7766666666666666,0.8133333333333334,0.9866666666666667

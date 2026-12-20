@@ -1,0 +1,4 @@
+true_language,samples,accuracy,product,problem,request,language
+combo,100,0.835,0.74,0.79,0.84,0.97
+kaz,100,0.7075,0.52,0.63,0.68,1.0
+rus,100,0.94,0.87,0.93,0.96,1.0

@@ -1,0 +1,19 @@
+{
+    "method": "QLoRA",
+    "quantization": "NF4",
+    "double_quantization": true,
+    "rank": 32,
+    "alpha": 64,
+    "seed": 42,
+    "epochs": 3,
+    "learning_rate": 0.0002,
+    "effective_batch_size": 16,
+    "trainable_params": 4325376,
+    "total_params": 498358144,
+    "trainable_percent": 0.8679252164483541,
+    "training_time_sec": 547.6668030340002,
+    "peak_memory_gib": 7.004354000091553,
+    "training_loss": 0.6785500937319816,
+    "best_validation_loss": 0.954272449016571,
+    "best_checkpoint": "/content/drive/MyDrive/DSSC5113/results/qlora_r32/seed_42/checkpoint-188"
+}
