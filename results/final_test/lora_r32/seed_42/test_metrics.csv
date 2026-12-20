@@ -1,0 +1,2 @@
+method,seed,test_size,mean_field_accuracy,json_validity,reply_presence,latency_sec,inference_memory_gib,product,problem_type,customer_request,language,explicit_request_accuracy,explicit_request_count,rus_accuracy,kaz_accuracy,combo_accuracy,exact_match,product_macro_f1,problem_type_macro_f1,customer_request_macro_f1,language_macro_f1
+lora_r32,42,160,0.746875,1.0,1.0,3.425452719612494,0.9737863540649414,0.6875,0.63125,0.86875,0.8,0.2727272727272727,11,0.86875,0.625,0.625,0.3875,0.6890794184167229,0.6330414593698176,0.4384388807069219,0.7090736424069757

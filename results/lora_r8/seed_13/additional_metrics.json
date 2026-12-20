@@ -1,0 +1,7 @@
+{
+    "explicit_request_accuracy": 0.5314685314685315,
+    "explicit_request_count": 143,
+    "rus_accuracy": 0.875,
+    "kaz_accuracy": 0.61,
+    "combo_accuracy": 0.7325
+}

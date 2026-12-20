@@ -1,0 +1,22 @@
+{
+    "base_model": "Qwen/Qwen2.5-0.5B-Instruct",
+    "seeds": [
+        13,
+        42,
+        2026
+    ],
+    "methods": [
+        "few_shot",
+        "lora_r32",
+        "qlora_r32"
+    ],
+    "rank": 32,
+    "alpha": 64,
+    "few_shot_examples": 5,
+    "max_new_tokens": 150,
+    "do_sample": false,
+    "test_size": 160,
+    "test_commit": "874460eafb86bb7e8f799c6e5509f561cb66ea51",
+    "quantization": "NF4",
+    "gpu": "Tesla T4"
+}

@@ -1,0 +1,2 @@
+method,rank,seed,mean_field_accuracy,json_validity,reply_presence,latency_sec,inference_memory_gib,product,problem_type,customer_request,language
+LoRA,32,2026,0.8325,1.0,1.0,3.7994257577299746,0.9667439460754395,0.73,0.8066666666666666,0.81,0.9833333333333333

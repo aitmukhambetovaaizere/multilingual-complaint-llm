@@ -1,0 +1,2 @@
+method,seed,test_size,mean_field_accuracy,json_validity,reply_presence,latency_sec,inference_memory_gib,product,problem_type,customer_request,language,explicit_request_accuracy,explicit_request_count,rus_accuracy,kaz_accuracy,combo_accuracy,exact_match,product_macro_f1,problem_type_macro_f1,customer_request_macro_f1,language_macro_f1
+few_shot,13,160,0.3984375,1.0,0.8,1.8259566811250039,0.9866971969604492,0.575,0.575,0.0375,0.40625,0.0,11,0.3,0.5905172413793104,0.25,0.00625,0.20133024869866975,0.4049792212528673,0.019230769230769232,0.24628833324485497

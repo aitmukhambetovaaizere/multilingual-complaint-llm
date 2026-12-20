@@ -1,0 +1,17 @@
+{
+    "method": "LoRA",
+    "rank": 32,
+    "alpha": 64,
+    "seed": 2026,
+    "epochs": 3,
+    "learning_rate": 0.0002,
+    "effective_batch_size": 16,
+    "trainable_params": 4325376,
+    "total_params": 498358144,
+    "trainable_percent": 0.8679252164483541,
+    "training_time_sec": 445.5650573169987,
+    "peak_memory_gib": 5.901556015014648,
+    "training_loss": 0.6415945342246522,
+    "best_validation_loss": 0.9439958930015564,
+    "best_checkpoint": "/content/drive/MyDrive/DSSC5113/results/lora_r32/seed_2026/checkpoint-188"
+}
